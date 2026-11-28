@@ -1,0 +1,22 @@
+{
+  "name": "heatmap",
+  "arguments": {
+    "polygon_aoi": {
+      "type": "Polygon",
+      "coordinates": [[
+        [-80.202, 25.768],
+        [-80.181, 25.768],
+        [-80.181, 25.786],
+        [-80.202, 25.786],
+        [-80.202, 25.768]
+      ]]
+    },
+    "date_time": {
+      "start_date": "2026-11-26",
+      "start_time": "15:00",
+      "filter_type": 1
+    },
+    "analytic_type": "tcm",
+    "granularity": 100
+  }
+}
